@@ -1,2 +1,2 @@
-# MEMORY CARDS GAME By Saurabh
+# Match-Mon-Game by Shiwank
 A memory based game.
